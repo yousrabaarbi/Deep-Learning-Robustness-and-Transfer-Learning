@@ -1,0 +1,4 @@
+split,images,purpose,percentage
+Training,40000,Model training,66.66666666666666
+Validation,10000,Model selection,16.666666666666664
+Test,10000,Independent final evaluation,16.666666666666664

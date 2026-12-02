@@ -1,0 +1,52 @@
+
+EXPERIMENT 08 — LEARNING RATE AND OPTIMIZER COMPARISON
+
+Objective
+---------
+Investigate the effect of learning rate and optimizer
+selection on full fine-tuning of ImageNet-pretrained
+ResNet-18 using CIFAR-10.
+
+Results
+-------
+A: AdamW, LR 0.0001  = 93.56%
+B: AdamW, LR 0.00001 = 93.10%
+C: AdamW, LR 0.0005  = 90.08%
+D: AdamW, LR 0.001   = 86.78%
+E: Adam,  LR 0.0001  = 93.72%
+F: SGD,   LR 0.001   = 94.01%
+
+Best configuration
+------------------
+Optimizer: sgd
+Learning rate: 0.001
+Momentum: 0.9
+Best epoch: 5
+Validation accuracy: 94.01%
+Improvement over baseline: 0.45 pp
+Relative error reduction: 6.99%
+
+Conclusion
+----------
+Among the tested AdamW learning rates, 0.0001
+achieved the highest validation accuracy.
+
+The smaller learning rate of 0.00001 demonstrated
+slower but more consistent learning.
+
+Larger AdamW learning rates produced lower
+validation accuracy under the tested conditions.
+
+SGD with momentum achieved the highest observed
+validation accuracy among all six configurations.
+
+Experiment 09 will investigate whether augmentation
+and regularization can improve generalization.
+
+Limitations
+-----------
+Only one random seed was tested.
+Each configuration was trained for five epochs.
+Optimizer learning rates were not exhaustively tuned.
+The independent test dataset remains untouched.
+The results concern CIFAR-10 object classification.

@@ -1,0 +1,2 @@
+n_probes,n_conditions,facenet_mean_rank1_pct,arcface_mean_rank1_pct,difference_pp,ci_lower_pp,ci_upper_pp,bootstrap_standard_error_pp
+1680,25,73.72619047619048,89.10952380952381,15.383333333333333,14.476130952380952,16.280952380952378,0.4633010900844657

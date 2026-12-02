@@ -1,0 +1,2 @@
+config_id,optimizer,learning_rate,weight_decay,epochs,best_epoch,best_val_accuracy,best_epoch_val_loss,final_train_accuracy,final_val_accuracy,final_train_loss,final_val_loss,total_time_seconds,improvement_pp,trainable_parameters,checkpoint
+C,adamw,0.0005,0.0001,5,5,90.08,0.3213442546844482,96.705,90.08,0.09825869776308536,0.3213442546844482,153.49994480199985,-3.480000000000004,11181642,exp08_C_best.pth

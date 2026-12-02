@@ -1,0 +1,5 @@
+metric,maximum_absolute_difference,values_match
+train_loss,0.0,True
+train_accuracy,0.0,True
+val_loss,0.0,True
+val_accuracy,0.0,True

@@ -1,0 +1,29 @@
+{
+    "experiment": "EXP07",
+    "title": "Fine-tuning depth comparison",
+    "dataset": "CIFAR-10",
+    "architecture": "ResNet-18",
+    "initialization": "ImageNet pretrained",
+    "seed": 42,
+    "epochs_per_strategy": 5,
+    "batch_size": 64,
+    "learning_rate": 0.0001,
+    "optimizer": "AdamW",
+    "weight_decay": 0.0001,
+    "augmentation": false,
+    "mixed_precision": true,
+    "training_images": 40000,
+    "validation_images": 10000,
+    "test_set_used": false,
+    "gpu_count_used": 1,
+    "best_strategy": "full",
+    "best_epoch": 2,
+    "best_validation_accuracy": 93.56,
+    "limitations": [
+        "One random seed per configuration",
+        "Frozen backbone timing affected by worker warnings",
+        "Training accuracy measured during weight updates",
+        "Test dataset not evaluated",
+        "Object classification study, not face recognition"
+    ]
+}

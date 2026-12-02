@@ -1,0 +1,2 @@
+config_id,name,optimizer,learning_rate,momentum,augmentation,weight_decay,label_smoothing,epochs,best_epoch,best_val_accuracy,best_epoch_val_loss,final_train_accuracy,final_val_accuracy,final_train_loss,final_val_loss,generalization_gap,improvement_pp,total_time_seconds,trainable_parameters,checkpoint
+D,Combined regularization,sgd,0.001,0.9,True,0.001,0.1,5,5,94.06,0.27453352546691895,92.885,94.06,0.7016551427841187,0.27453352546691895,-1.1749999999999972,0.04999999999999716,238.69129681999993,11181642,exp09_D_best.pth

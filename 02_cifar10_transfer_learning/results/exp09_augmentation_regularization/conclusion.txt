@@ -1,0 +1,86 @@
+EXPERIMENT 09
+AUGMENTATION AND REGULARIZATION
+
+Objective
+---------
+Evaluate the effects of data augmentation, stronger
+weight decay, label smoothing and longer training
+on a pretrained ResNet-18 model using CIFAR-10.
+
+Results
+-------
+Baseline: 94.01%
+Configuration A: 94.12%
+Configuration B: 94.04%
+Configuration C: 93.90%
+Configuration D: 94.06%
+Configuration E: 95.01%
+
+Data augmentation slightly improved validation
+accuracy compared with the baseline.
+
+Increasing weight decay produced only a small
+improvement after five epochs.
+
+Label smoothing alone slightly reduced validation
+accuracy under the tested conditions.
+
+Combining the three regularization methods achieved
+94.06% validation accuracy after five epochs.
+
+Extending the combined configuration to ten epochs
+produced the highest validation accuracy of 95.01%
+at epoch nine.
+
+Final Selected Model
+--------------------
+Architecture: ResNet-18
+Dataset: CIFAR-10
+Fine-tuning: Full
+Configuration: E
+Optimizer: SGD
+Learning rate: 0.001
+Momentum: 0.9
+Weight decay: 0.001
+Label smoothing: 0.1
+Data augmentation: Enabled
+Training epochs: 10
+Selected epoch: 9
+Best validation accuracy: 95.01%
+Improvement over baseline: 1.00 percentage point
+Relative error reduction: 16.69%
+
+Computational Cost
+------------------
+Total additional training epochs: 30
+Total configurations including baseline: 6
+Total additional training time: 20.60 minutes
+
+Limitations
+-----------
+The experiments used a single random seed and
+a fixed training-validation split.
+
+Small differences between configurations should
+not be interpreted as statistically significant
+without further analysis.
+
+Training accuracy on augmented images is not
+directly comparable with accuracy on clean images.
+
+Training losses with and without label smoothing
+use different objectives.
+
+Configuration E used a larger training budget
+than the other configurations.
+
+The official CIFAR-10 test set was not used
+for training or model selection.
+
+These results concern CIFAR-10 image classification,
+not biometric identification or face recognition.
+
+Next Step
+---------
+Evaluate the selected checkpoint on the independent
+official CIFAR-10 test set in Experiment 10.

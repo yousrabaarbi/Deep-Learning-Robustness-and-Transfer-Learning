@@ -1,0 +1,33 @@
+{
+    "experiment": "EXP08",
+    "title": "Learning rate and optimizer comparison",
+    "dataset": "CIFAR-10",
+    "architecture": "ResNet-18",
+    "initialization": "ImageNet pretrained",
+    "strategy": "full",
+    "seed": 42,
+    "epochs_per_configuration": 5,
+    "batch_size": 64,
+    "weight_decay": 0.0001,
+    "momentum": 0.9,
+    "augmentation": false,
+    "mixed_precision": true,
+    "test_set_used": false,
+    "training_images": 40000,
+    "validation_images": 10000,
+    "configurations_tested": 6,
+    "best_configuration": "F",
+    "best_optimizer": "sgd",
+    "best_learning_rate": 0.001,
+    "best_epoch": 5,
+    "best_validation_accuracy": 94.01,
+    "best_checkpoint": "exp08_F_best.pth",
+    "limitations": [
+        "One random seed per configuration",
+        "Limited learning rate search",
+        "Five epochs per configuration",
+        "Different learning rates across optimizers",
+        "Independent test set not evaluated",
+        "Object classification study"
+    ]
+}

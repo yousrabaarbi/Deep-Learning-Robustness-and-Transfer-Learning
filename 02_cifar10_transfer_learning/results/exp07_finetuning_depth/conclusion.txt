@@ -1,0 +1,51 @@
+
+EXPERIMENT 07 — FINE-TUNING DEPTH COMPARISON
+
+Objective
+---------
+Compare three transfer learning strategies using
+ImageNet-pretrained ResNet-18 on CIFAR-10.
+
+Results
+-------
+Frozen backbone:
+    Best validation accuracy: 83.19%
+    Trainable parameters: 5,130
+
+Partial fine-tuning:
+    Best validation accuracy: 92.15%
+    Trainable parameters: 8,398,858
+
+Full fine-tuning:
+    Best validation accuracy: 93.56%
+    Trainable parameters: 11,181,642
+
+Best configuration:
+    Strategy: full
+    Best epoch: 2
+    Validation accuracy: 93.56%
+    Improvement over frozen: 10.37 pp
+    Relative error reduction: 61.69%
+
+Conclusion
+----------
+Full fine-tuning achieved the highest observed
+validation accuracy under the tested configuration.
+
+Partial and full fine-tuning showed signs of
+overfitting in later epochs.
+
+Weight comparison verified that the intended
+pretrained parameters were updated, while frozen
+parameters and frozen BatchNorm buffers remained
+unchanged.
+
+Further experiments will investigate learning rates,
+optimizers, augmentation and regularization.
+
+Limitations
+-----------
+Only one random seed was tested.
+Training times may be affected by DataLoader warnings.
+The independent test set remains untouched.
+These results concern CIFAR-10 object classification.

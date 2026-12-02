@@ -1,0 +1,6 @@
+model_id,name,correct_predictions,test_images,test_accuracy,ci_lower_pct,ci_upper_pct,confidence_level
+frozen,Frozen backbone,8403,10000,84.03,83.29896257329948,84.73490249759227,0.95
+partial,Partial fine-tuning,9194,10000,91.94,91.3902134262914,92.45757679037624,0.95
+full,Full fine-tuning,9344,10000,93.44,92.93787462276218,93.90876359879343,0.95
+optimized,Optimized optimizer,9368,10000,93.68,93.18612058051991,94.14033332181776,0.95
+final,Final selected model,9481,10000,94.81,94.35776680899382,95.22781925702614,0.95

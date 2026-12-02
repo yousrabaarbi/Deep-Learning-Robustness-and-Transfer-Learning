@@ -1,0 +1,6 @@
+metric,value
+Validation accuracy at epoch 5,94.06
+Validation accuracy at epoch 10,94.75
+Best validation accuracy,95.01
+Improvement from epoch 5 to 10 (pp),0.6899999999999977
+Best improvement beyond 5 epochs (pp),0.9500000000000028

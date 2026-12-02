@@ -1,0 +1,54 @@
+{
+    "experiment": "Experiment 09",
+    "objective": "Evaluate augmentation, weight decay, label smoothing and training duration",
+    "model": "ResNet18",
+    "dataset": "CIFAR-10",
+    "seed": 42,
+    "image_size": 128,
+    "batch_size": 64,
+    "training_images": 40000,
+    "validation_images": 10000,
+    "optimizer": "SGD",
+    "learning_rate": 0.001,
+    "momentum": 0.9,
+    "configurations": {
+        "A": {
+            "name": "Data augmentation",
+            "augmentation": true,
+            "weight_decay": 0.0001,
+            "label_smoothing": 0.0,
+            "epochs": 5
+        },
+        "B": {
+            "name": "Stronger weight decay",
+            "augmentation": false,
+            "weight_decay": 0.001,
+            "label_smoothing": 0.0,
+            "epochs": 5
+        },
+        "C": {
+            "name": "Label smoothing",
+            "augmentation": false,
+            "weight_decay": 0.0001,
+            "label_smoothing": 0.1,
+            "epochs": 5
+        },
+        "D": {
+            "name": "Combined regularization",
+            "augmentation": true,
+            "weight_decay": 0.001,
+            "label_smoothing": 0.1,
+            "epochs": 5
+        },
+        "E": {
+            "name": "Longer training",
+            "augmentation": true,
+            "weight_decay": 0.001,
+            "label_smoothing": 0.1,
+            "epochs": 10
+        }
+    },
+    "total_new_training_epochs": 30,
+    "validation_loss": "Standard cross-entropy",
+    "test_set_evaluated": false
+}

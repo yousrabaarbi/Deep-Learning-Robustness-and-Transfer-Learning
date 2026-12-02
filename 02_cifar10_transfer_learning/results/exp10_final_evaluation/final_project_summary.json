@@ -1,0 +1,111 @@
+{
+    "project": "Transfer Learning and Fine-Tuning of ResNet-18 on CIFAR-10",
+    "experiments": [
+        6,
+        7,
+        8,
+        9,
+        10
+    ],
+    "dataset": {
+        "name": "CIFAR-10",
+        "training_images": 40000,
+        "validation_images": 10000,
+        "test_images": 10000,
+        "classes": 10,
+        "image_size": 128,
+        "seed": 42
+    },
+    "final_model": {
+        "model": "ResNet18",
+        "dataset": "CIFAR-10",
+        "fine_tuning": "full",
+        "selected_experiment": "exp09_augmentation_regularization",
+        "selected_configuration": "E",
+        "optimizer": "SGD",
+        "learning_rate": 0.001,
+        "momentum": 0.9,
+        "augmentation": true,
+        "weight_decay": 0.001,
+        "label_smoothing": 0.1,
+        "training_epochs": 10,
+        "best_epoch": 9,
+        "best_validation_accuracy": 95.01,
+        "best_validation_loss": 0.2456145708084106,
+        "improvement_pp": 1.0,
+        "relative_error_reduction_pct": 16.694490818030065,
+        "checkpoint": "exp09_E_best.pth",
+        "selection_criterion": "Highest validation accuracy; validation loss used to break ties",
+        "seed": 42,
+        "test_set_used_for_selection": false
+    },
+    "test_results": {
+        "accuracy_pct": 94.81,
+        "macro_precision_pct": 94.80887621180032,
+        "macro_recall_pct": 94.81,
+        "macro_f1_pct": 94.80263003031094,
+        "cross_entropy_loss": 0.2499113675117492,
+        "correct_predictions": 9481,
+        "incorrect_predictions": 519,
+        "confidence_interval_95_pct": [
+            94.35776680899382,
+            95.22781925702614
+        ]
+    },
+    "improvements": {
+        "vs_frozen_pp": 10.780000000000001,
+        "vs_optimized_pp": 1.1299999999999955,
+        "errors_reduced": 1078,
+        "relative_error_reduction_pct": 67.50156543519098,
+        "classes_improved_vs_frozen": 10
+    },
+    "statistical_analysis": {
+        "pairwise_comparisons": 10,
+        "significant_comparisons": 9,
+        "significant_final_comparisons": 4,
+        "bootstrap_repetitions": 10000,
+        "confidence_level": 0.95,
+        "multiple_testing_correction": "Holm",
+        "final_vs_frozen_adjusted_p": 4.222889216263778e-206,
+        "final_vs_optimized_adjusted_p": 2.8042114817733005e-07,
+        "optimized_vs_full_adjusted_p": 0.2907644754694996
+    },
+    "per_class_analysis": {
+        "best_class": "automobile",
+        "best_class_accuracy_pct": 97.2,
+        "worst_class": "cat",
+        "worst_class_accuracy_pct": 87.4,
+        "most_improved_class": "bird",
+        "largest_class_improvement_pp": 16.599999999999994,
+        "most_frequent_confusion": {
+            "true_class": "cat",
+            "predicted_class": "dog",
+            "count": 71
+        }
+    },
+    "computational_efficiency": {
+        "gpu": "Tesla T4",
+        "precision": "FP16 autocast",
+        "total_parameters": 11181642,
+        "checkpoint_size_mib": 42.73072338104248,
+        "single_image_latency_ms": 2.9634478414058685,
+        "batch64_throughput_images_per_second": 5931.949977875608,
+        "batch64_peak_allocated_memory_mib": 142.06298828125,
+        "architecture_changed": false,
+        "preprocessing_included_in_benchmark": false,
+        "data_transfer_included_in_benchmark": false
+    },
+    "limitations": [
+        "Training experiments used one random seed.",
+        "Statistical tests compare fixed trained checkpoints.",
+        "The optimizer and learning rate changed together.",
+        "Final configuration combines augmentation, weight decay, label smoothing and longer training.",
+        "Inference benchmarks use synthetic GPU inputs.",
+        "The final model has higher cross-entropy loss than the optimized model despite higher accuracy.",
+        "Results apply to CIFAR-10 image classification, not biometric identification or face fine-tuning."
+    ],
+    "test_set_used_for_model_selection": false,
+    "additional_training_in_exp10": false,
+    "experiment10_figures": 21,
+    "status": "completed"
+}

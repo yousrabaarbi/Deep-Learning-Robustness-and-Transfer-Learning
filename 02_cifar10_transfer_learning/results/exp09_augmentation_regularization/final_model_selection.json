@@ -1,0 +1,23 @@
+{
+    "model": "ResNet18",
+    "dataset": "CIFAR-10",
+    "fine_tuning": "full",
+    "selected_experiment": "exp09_augmentation_regularization",
+    "selected_configuration": "E",
+    "optimizer": "SGD",
+    "learning_rate": 0.001,
+    "momentum": 0.9,
+    "augmentation": true,
+    "weight_decay": 0.001,
+    "label_smoothing": 0.1,
+    "training_epochs": 10,
+    "best_epoch": 9,
+    "best_validation_accuracy": 95.01,
+    "best_validation_loss": 0.2456145708084106,
+    "improvement_pp": 1.0,
+    "relative_error_reduction_pct": 16.694490818030065,
+    "checkpoint": "exp09_E_best.pth",
+    "selection_criterion": "Highest validation accuracy; validation loss used to break ties",
+    "seed": 42,
+    "test_set_used_for_selection": false
+}

@@ -1,0 +1,4 @@
+strategy,total_parameters,trainable_parameters,frozen_parameters,trainable_pct
+frozen,11181642,5130,11176512,0.04587877165088992
+partial,11181642,8398858,2782784,75.11292169790448
+full,11181642,11181642,0,100.0

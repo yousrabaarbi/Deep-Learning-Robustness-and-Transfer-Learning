@@ -1,0 +1,30 @@
+{
+    "seed": 42,
+    "dataset": "CIFAR-10",
+    "architecture": "ResNet-18",
+    "pretrained_weights": "IMAGENET1K_V1",
+    "num_classes": 10,
+    "image_size": 128,
+    "batch_size": 64,
+    "num_workers": 2,
+    "mean": [
+        0.485,
+        0.456,
+        0.406
+    ],
+    "std": [
+        0.229,
+        0.224,
+        0.225
+    ],
+    "training_images": 40000,
+    "validation_images": 10000,
+    "test_images": 10000,
+    "strategies": [
+        "frozen",
+        "partial",
+        "full"
+    ],
+    "torch_version": "2.11.0+cu130",
+    "torchvision_version": "0.26.0+cu130"
+}

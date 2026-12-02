@@ -1,0 +1,6 @@
+model_id,name,total_parameters,checkpoint_size_mb,original_trainable_parameters,original_trainable_pct
+frozen,Frozen backbone,11181642,42.73133373260498,5130,0.04587877165088992
+partial,Partial fine-tuning,11181642,42.73145580291748,8398858,75.11292169790448
+full,Full fine-tuning,11181642,42.73108959197998,11181642,100.0
+optimized,Optimized optimizer,11181642,42.73072338104248,11181642,100.0
+final,Final selected model,11181642,42.73072338104248,11181642,100.0

@@ -1,0 +1,2 @@
+strategy,epochs,learning_rate,weight_decay,best_epoch,best_val_accuracy,final_train_accuracy,final_val_accuracy,total_time_seconds,trainable_parameters
+partial,5,0.0001,0.0001,3,92.15,99.66,91.25,122.94811419000007,8398858

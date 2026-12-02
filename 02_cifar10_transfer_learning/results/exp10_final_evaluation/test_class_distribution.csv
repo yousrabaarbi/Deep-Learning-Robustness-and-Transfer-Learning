@@ -1,0 +1,11 @@
+class_id,class_name,test_images,percentage
+0,airplane,1000,10.0
+1,automobile,1000,10.0
+2,bird,1000,10.0
+3,cat,1000,10.0
+4,deer,1000,10.0
+5,dog,1000,10.0
+6,frog,1000,10.0
+7,horse,1000,10.0
+8,ship,1000,10.0
+9,truck,1000,10.0

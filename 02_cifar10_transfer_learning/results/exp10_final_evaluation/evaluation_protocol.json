@@ -1,0 +1,63 @@
+{
+    "experiment": "Experiment 10",
+    "dataset": "CIFAR-10",
+    "architecture": "ResNet18",
+    "seed": 42,
+    "training_images": 40000,
+    "validation_images": 10000,
+    "expected_test_images": 10000,
+    "image_size": 128,
+    "batch_size": 64,
+    "models": {
+        "frozen": {
+            "name": "Frozen backbone",
+            "experiment": "EXP07",
+            "checkpoint": "exp07_frozen_best.pth",
+            "validation_accuracy": 83.19
+        },
+        "partial": {
+            "name": "Partial fine-tuning",
+            "experiment": "EXP07",
+            "checkpoint": "exp07_partial_best.pth",
+            "validation_accuracy": 92.15
+        },
+        "full": {
+            "name": "Full fine-tuning",
+            "experiment": "EXP07",
+            "checkpoint": "exp07_full_best.pth",
+            "validation_accuracy": 93.56
+        },
+        "optimized": {
+            "name": "Optimized optimizer",
+            "experiment": "EXP08",
+            "checkpoint": "exp08_F_best.pth",
+            "validation_accuracy": 94.01
+        },
+        "final": {
+            "name": "Final selected model",
+            "experiment": "EXP09",
+            "checkpoint": "exp09_E_best.pth",
+            "validation_accuracy": 95.01
+        }
+    },
+    "selected_final_model": "final",
+    "selected_checkpoint": "exp09_E_best.pth",
+    "selection_based_on": "Validation accuracy",
+    "training_allowed": false,
+    "hyperparameter_tuning_allowed": false,
+    "test_augmentation": false,
+    "metrics": [
+        "accuracy",
+        "macro_precision",
+        "macro_recall",
+        "macro_f1",
+        "weighted_f1",
+        "cross_entropy_loss",
+        "per_class_accuracy",
+        "confusion_matrix",
+        "confidence_interval",
+        "paired_statistical_comparison",
+        "inference_latency",
+        "inference_throughput"
+    ]
+}
